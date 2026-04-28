@@ -1,0 +1,79 @@
+.sim-panel {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sim-ready {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0;
+}
+
+.sim-ready p {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.sim-hint {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.sim-running {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.sim-progress-bar {
+  width: 100%;
+  height: 4px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.sim-progress-fill {
+  height: 100%;
+  width: 60%;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple));
+  border-radius: 2px;
+  animation: shimmer 1.5s infinite;
+  background-size: 200% 100%;
+}
+
+.sim-improvements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.sim-imp-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  padding: 3px 8px;
+  background: rgba(255,255,255,0.02);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+}
+
+.sim-imp-item strong {
+  color: var(--text-primary);
+}
+
+.imp-icon.green { color: var(--status-green); }
+.imp-icon.blue { color: var(--accent-blue); }

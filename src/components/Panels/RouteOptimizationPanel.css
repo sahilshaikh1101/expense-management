@@ -1,0 +1,107 @@
+.optimize-panel {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.opt-no-alt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: var(--status-green-bg);
+  border: 1px solid rgba(16, 185, 129, 0.15);
+  border-radius: var(--radius-md);
+  font-size: 12px;
+  color: var(--status-green);
+}
+
+.route-comparison {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.route-card {
+  flex: 1;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.route-card.current {
+  background: rgba(239, 68, 68, 0.04);
+  border-color: rgba(239, 68, 68, 0.15);
+}
+
+.route-card.recommended {
+  background: rgba(16, 185, 129, 0.04);
+  border-color: rgba(16, 185, 129, 0.15);
+}
+
+.route-card-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.route-card.current .route-card-label { color: var(--status-red); }
+.route-card.recommended .route-card-label { color: var(--status-green); }
+
+.route-card-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.route-card-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.route-card-stats > div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+}
+
+.stat-label { color: var(--text-muted); }
+.stat-value { font-weight: 600; color: var(--text-primary); }
+.stat-value.risk-low { color: var(--status-green); }
+.stat-value.risk-medium { color: var(--status-yellow); }
+.stat-value.risk-high { color: var(--status-red); }
+
+.route-arrow {
+  display: flex;
+  align-items: center;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.route-changes {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  padding: 6px 0;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.change-item strong {
+  color: var(--text-primary);
+}
+
+.route-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  justify-content: flex-end;
+}
